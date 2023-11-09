@@ -1,6 +1,5 @@
 ### Support:<br>
+[Donate](https://boosty.to/p1azmer/donate)<br>
 [TELEGRAM](https://t.me/p1azmer)<br>
-[Discord channel](https://discord.gg/UTUupGRZK2)<br>
+[Discord channel](https://discord.gg/ajnPb3fdKq)<br>
 Discord: p1azmer
-***
-[VK](https://vk.com/ru.milow) _- отвечаю очень редко_
