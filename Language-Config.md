@@ -127,6 +127,15 @@ Test_Message:
   - '&7Have a nice day!'
 ```
 
+# Examples
+
+**Send message with url and copy:**
+```yaml
+Test_Message:
+  - '<? open_url:"https://example.com/" show_text:"Open"?>Open site</> or'
+  - '<? copy_to_clipboard:"https://example.com/" show_text:"Copy"?>Copy link</>'
+```
+
 As you can see, we put message options on it's own line. It will be converted to an empty line and will be skipped in game. As we set message type to TITLES, it can't display more than 2 lines.
 
 **Please note:** If you want to use empty lines in your messages, leave at least one color code in them instead of making it completely empty, otherwise they won't be displayed. 
