@@ -1,4 +1,4 @@
-Each plugin depends on NexEngine has a `/lang/` folder with configs of translatable messages for different languages. There are some tips and features you can use to customize your messages and redefine the plugin style.
+Each plugin depends on PLAZMER-ENGINE has a `/lang/` folder with configs of translatable messages for different languages. There are some tips and features you can use to customize your messages and redefine the plugin style.
 
 # Creating Language
 To create a new language config, use the following filename pattern: `messages_` + your language code. For example, `messages_ru.yml`. Then, in plugin **config.yml** in `Plugin.Language` option set your language code, `ru` in this example. 
@@ -34,6 +34,7 @@ Use the following pattern before the message to set options: `<! option1:"value"
 
 * **Prefix**. Sets if message will have a plugin prefix.  
   By default, every message will have a plugin prefix until you set prefix option to false.
+  Allowed values: `true`, `false`.
   ```yaml
   Test_Message: '<! prefix:"false" !>&eHello!'
   ```
@@ -42,6 +43,12 @@ Use the following pattern before the message to set options: `<! option1:"value"
   Navigate to the [Sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) page for a list of all sound names.
   ```yaml
   Test_Message: '<! sound:"ENTITY_PLAYER_LEVEL_UP" !>&eHello!'
+  ```
+
+* **PAPI**: Tells plugin to use PlaceholderAPI placeholders in the message.  
+  Allowed values: `true`, `false`.
+  ```yaml
+  Test_Message: '<! papi:"true" !>Hello, %player_name%. Your balance: $%vault_eco_balance_formatted%.'
   ```
 
 # JSON Formatting
