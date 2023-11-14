@@ -47,13 +47,6 @@ Content:
       - 'say Hello %player_name%!'
 
   page_previous:
-    Priority: 10
-    Item:
-      Material: ENDER_EYE
-      Name: '&e&l← Previous Page'
-    Slots: 43
-    Type: PAGE_PREVIOUS
-  page_previous:
     Priority: 5
     Slots: 48
     Type: PAGE_PREVIOUS
